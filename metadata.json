@@ -1,0 +1,8 @@
+{
+  "name": "Free2Go",
+  "description": "Real-time police encounter support app offering legal guidance, transcription, and community safety tools.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
